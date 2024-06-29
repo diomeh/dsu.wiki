@@ -68,11 +68,11 @@ backup -h
 
 ### Running locally
 
-You can also run the scripts locally by calling them from the `src` directory, just make sure to give them execution permissions:
+You can also run the scripts locally by calling them from the `sh` directory, just make sure to give them execution permissions:
 
 ```sh
-chmod +x ./src/backup.sh
-./src/backup.sh -h
+chmod +x ./sh/backup.sh
+./sh/backup.sh -h
 ```
 
 ## Local development
